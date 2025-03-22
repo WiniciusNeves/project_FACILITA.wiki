@@ -2,11 +2,13 @@
 
 Usaremos a convenção Conventional Commits para manter um histórico organizado e facilitar automação de versões. A estrutura básica do commit será:
 
-``
-tipo(escopo): mensagem
-[Opcional] Corpo detalhado do commit
-[Opcional] Referência a issues ou tarefas
-``
+
+`tipo(escopo): mensagem`
+
+`[Opcional] Corpo detalhado do commit`
+
+`[Opcional] Referência a issues ou tarefas`
+
 ## Tipos de Commit
 
 * **feat**: Adiciona uma nova funcionalidade ao projeto.
