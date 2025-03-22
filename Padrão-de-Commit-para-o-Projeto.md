@@ -6,7 +6,6 @@ Usaremos a convenção Conventional Commits para manter um histórico organizado
 `tipo(escopo): mensagem`
 
 `[Opcional] Corpo detalhado do commit`
-
 `[Opcional] Referência a issues ou tarefas`
 
 ## Tipos de Commit
@@ -47,6 +46,8 @@ Associando commits a uma issue:
 Closes #42`
 
 ## Práticas Recomendadas
+* Sempre crie uma nova branch para qualquer nova funcionalidade ou correção antes de mesclar na branch principal.
+
 * Escrever commits no imperativo (ex.: "adiciona" em vez de "adicionado").
 
 * Manter a mensagem curta e descritiva.
